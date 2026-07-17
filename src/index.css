@@ -1,0 +1,231 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f4f8f5;
+  color: #222;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+section {
+  padding: 80px 0;
+}
+
+
+.navbar {
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.nav-link {
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #ffd54f !important;
+}
+
+
+
+.hero-section,
+.dashboard-hero {
+  background: linear-gradient(135deg, #198754, #28a745);
+  color: white;
+  border-radius: 25px;
+  padding: 60px;
+  margin-bottom: 50px;
+  box-shadow: 0 15px 35px rgba(25, 135, 84, 0.25);
+}
+
+
+
+.card {
+  border-radius: 18px;
+  transition: all 0.35s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.card-header {
+  border-radius: 18px 18px 0 0 !important;
+}
+
+
+
+.glass-card {
+  background: rgba(255,255,255,0.75);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255,255,255,0.4);
+}
+
+.btn {
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.btn-success:hover {
+  transform: scale(1.05);
+}
+
+.btn-warning:hover,
+.btn-primary:hover,
+.btn-secondary:hover,
+.btn-danger:hover {
+  transform: scale(1.05);
+}
+img {
+  transition: 0.4s;
+  border-radius: 16px;
+}
+
+img:hover {
+  transform: scale(1.03);
+}
+
+.badge {
+  font-size: 14px;
+  padding: 10px 14px;
+  border-radius: 30px;
+}
+
+.alert {
+  border-radius: 15px;
+}
+
+.form-control,
+.form-select {
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #198754;
+  box-shadow: 0 0 0 0.2rem rgba(25, 135, 84, 0.2);
+}
+
+.table {
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.shadow-lg {
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12) !important;
+}
+
+.fade-up {
+  animation: fadeUp 0.7s ease;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+footer {
+  margin-top: 60px;
+}
+
+@media (max-width: 992px) {
+  .display-4,
+  .display-5 {
+    font-size: 2rem;
+  }
+
+  .card {
+    margin-bottom: 20px;
+  }
+
+  .btn {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .navbar-brand {
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .container {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.6rem;
+  }
+
+  h3 {
+    font-size: 1.3rem;
+  }
+
+  .card-body {
+    padding: 20px;
+  }
+}
+.report-card{
+    transition:.35s;
+    border-radius:18px;
+}
+
+.report-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 45px rgba(0,0,0,.20);
+}
+
+.card-header{
+    border-radius:18px 18px 0 0 !important;
+}
+
+.btn{
+    border-radius:10px;
+}
+.card{
+    border-radius:20px;
+    transition:.35s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 40px rgba(0,0,0,.15)!important;
+}
