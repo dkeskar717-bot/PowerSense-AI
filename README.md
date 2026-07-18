@@ -1,16 +1,155 @@
-# React + Vite
+# 🌞 PowerSense AI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An AI-powered web application that helps homeowners and farmers estimate the most suitable solar power system using electricity bill analysis and intelligent recommendations.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+https://power-sense-ai-lilac.vercel.app
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📖 Overview
 
-## Expanding the ESLint configuration
+PowerSense AI simplifies the process of adopting solar energy by providing personalized recommendations based on electricity consumption and agricultural requirements.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+The platform uses OCR technology to extract information from electricity bills and leverages AI to recommend an appropriate solar system, estimate installation costs, calculate subsidies, predict monthly savings, and estimate return on investment (ROI).
+
+---
+
+## ✨ Key Features
+
+- 📄 OCR-based electricity bill analysis
+- 🤖 AI-powered solar recommendations
+- 🏠 Home solar estimation
+- 🌾 Agricultural solar recommendations
+- 🔐 Secure Firebase Authentication
+- ☁️ Firestore cloud database
+- 📊 Interactive dashboard with analytics
+- 📑 PDF report generation
+- 📁 Report history management
+- 📱 Responsive user interface
+
+---
+
+## 🛠 Tech Stack
+
+### Frontend
+
+- React.js
+- Vite
+- Bootstrap 5
+
+### Backend & Cloud
+
+- Firebase Authentication
+- Cloud Firestore
+- Firebase Storage
+
+### AI & ML
+
+- Google Gemini API
+- Tesseract OCR
+
+### Deployment
+
+- Vercel
+
+---
+
+## ⚙️ Project Workflow
+
+```
+User
+   │
+   ▼
+Upload Electricity Bill
+   │
+   ▼
+OCR (Tesseract)
+   │
+   ▼
+Extracted Bill Data
+   │
+   ▼
+Gemini AI Analysis
+   │
+   ▼
+Solar Recommendation
+   │
+   ▼
+Firestore Database
+   │
+   ▼
+Dashboard & PDF Report
+```
+
+---
+
+## 📂 Project Structure
+
+```
+src
+ ├── components
+ ├── context
+ ├── pages
+ ├── services
+ ├── assets
+ ├── firebase.js
+ └── App.jsx
+```
+
+---
+
+## 💻 Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/dkeskar717-bot/PowerSense-AI.git
+```
+
+Navigate into the project
+
+```bash
+cd PowerSense-AI
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Create a `.env` file and configure Firebase and Gemini API credentials.
+
+Run the project
+
+```bash
+npm run dev
+```
+
+---
+
+## 🎯 Future Enhancements
+
+- Solar panel marketplace
+- AI chatbot assistant
+- Weather-based solar prediction
+- Multi-language support
+- Advanced analytics dashboard
+
+---
+
+## 👨‍💻 Developer
+
+**Vivek Keskar**
+
+B.Tech Information Technology
+
+Vidya Pratishthan's Kamalnayan Bajaj Institute of Engineering & Technology, Baramati
+
+---
+
+## 📄 License
+
+This project is developed for educational and hackathon purposes.
