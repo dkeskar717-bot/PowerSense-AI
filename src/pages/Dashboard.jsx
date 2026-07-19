@@ -33,8 +33,10 @@ export default function Dashboard() {
   }, [currentUser]);
 
   async function loadDashboard() {
+    console.log("1. loadDashboard started");
     try {
       setLoading(true);
+      console.log("2. currentUser:", currentUser);
 
       const q = query(
         collection(db, "solarReports"),
