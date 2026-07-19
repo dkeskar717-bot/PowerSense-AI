@@ -9,6 +9,7 @@ import FarmSolar from "./pages/FarmSolar";
 import Result from "./pages/Result";
 import FarmResult from "./pages/FarmResult";
 import FarmHistory from "./pages/FarmHistory";
+import ReportHistory from "./pages/ReportHistory";
 
 import ProtectedRoute from "./components/ProtectedRoute";
 
@@ -20,23 +21,7 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/login" element={<Login />} />
         <Route path="/signup" element={<Signup />} />
-        <Route
-              path="/farm-result"
-              element={
-                <ProtectedRoute>
-                  <FarmResult />
-                </ProtectedRoute>
-              }
-            />
 
-            <Route
-              path="/farm-history"
-              element={
-                <ProtectedRoute>
-                  <FarmHistory />
-                </ProtectedRoute>
-              }
-            />
         {/* Protected Routes */}
         <Route
           path="/dashboard"
@@ -70,6 +55,33 @@ function App() {
           element={
             <ProtectedRoute>
               <Result />
+            </ProtectedRoute>
+          }
+        />
+
+        <Route
+          path="/farm-result"
+          element={
+            <ProtectedRoute>
+              <FarmResult />
+            </ProtectedRoute>
+          }
+        />
+
+        <Route
+          path="/farm-history"
+          element={
+            <ProtectedRoute>
+              <FarmHistory />
+            </ProtectedRoute>
+          }
+        />
+
+        <Route
+          path="/report-history"
+          element={
+            <ProtectedRoute>
+              <ReportHistory />
             </ProtectedRoute>
           }
         />
